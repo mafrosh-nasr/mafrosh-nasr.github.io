@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mafrosh-nasr.github.io/sitemap.xml
